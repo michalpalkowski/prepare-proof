@@ -1,0 +1,27 @@
+# Rust build
+target/
+
+# Working directory with generated proofs
+work/
+
+# Generated proof files in root (symlinks)
+annotated_proof.json
+*_proof.json
+*_input.json
+*_output.json
+*_annotation_file.json
+benchmark.txt
+benchmark.md
+
+# Dotenv file (keep .env.example)
+.env
+
+# Bootloader generated files
+bootloader/*.bin
+bootloader/*_input.json
+bootloader/*_public_input.json
+bootloader/*.zip
+
+# Examples backup files
+examples/*/*.bak
+
